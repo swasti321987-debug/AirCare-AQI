@@ -1,0 +1,37 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="navbar">
+    <span>Air Quality Check</span>
+    <a href="/logout">Logout</a>
+</div>
+
+<div class="card">
+
+<div class="result-card {{color}}">
+    <h2>AQI: {{aqi}}</h2>
+    <h3>{{status}}</h3>
+    <p>{{advice}}</p>
+</div>
+
+{% if aqi >= 3 %}
+<h3>Are you feeling okay?</h3>
+
+<button onclick="yes()">Yes</button>
+<button onclick="no()">No</button>
+
+<div id="help" style="display:none;">
+<a href="tel:108" class="btn">🚑 Call Ambulance</a>
+<a href="tel:{{contact}}" class="btn">📞 Call Relative</a>
+</div>
+{% endif %}
+
+</div>
+
+<script>
+function yes(){
+ alert("Stay safe 😊");
+}
+function no(){
+ document.getElementById("help").style.display="block";
+}
+</script>
