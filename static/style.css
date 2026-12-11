@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    background: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9') no-repeat center/cover;
+    height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 15px;
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+}
+
+/* CARD */
+.card {
+    width: 350px;
+    margin: 60px auto;
+    padding: 30px;
+
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* INPUT */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    cursor: pointer;
+}
+
+/* RESULT COLORS */
+.green { background:#2ecc71; }
+.yellow { background:#f1c40f; }
+.orange { background:#e67e22; }
+.red { background:#e74c3c; }
+.darkred { background:#8e0000; }
+
+.result-card {
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+}
+
+/* CALL BUTTON */
+.btn {
+    display:block;
+    margin:10px;
+    padding:10px;
+    background:#2c3e50;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
